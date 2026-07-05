@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VSCode Shortcuts Online</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+      defer
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script src="js/variables.js" defer></script>
+    <script src="js/account.js" defer></script>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header class="bg-light border-bottom mb-3">
+      <div class="container py-2">
+        <div class="d-flex justify-content-center align-items-center mb-2">
+          <img
+            src="assets/logo.png"
+            alt="VSCode Logo"
+            class="logo-responsive me-2"
+          />
+          <span class="fw-bold title-responsive">Shortcuts Online</span>
+        </div>
+        <nav>
+          <ul class="nav justify-content-center border rounded bg-white">
+            <li class="nav-item">
+              <a class="nav-link px-3" href="shortcuts.html">Shortcuts</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="quiz.html">Kviz</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3 active fw-bold" href="account.html"
+                >Račun</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="flex-fill d-flex align-items-center">
+      <div class="container" style="max-width: 400px">
+        <h2 class="mb-4 text-center">Moj račun</h2>
+        <div id="user-info">
+          <table
+            class="table table-borderless w-100 mb-0 text-center align-middle"
+          >
+            <tbody>
+              <tr>
+                <th class="text-end pe-3" style="width: 50%">
+                  Korisničko ime:
+                </th>
+                <td class="text-start ps-3">
+                  <span id="info-username">testUser</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="text-end pe-3">Email:</th>
+                <td class="text-start ps-3">
+                  <span id="info-email">test@vub.hr</span>
+                </td>
+              </tr>
+              <tr>
+                <th class="text-end pe-3">Preferirani OS:</th>
+                <td class="text-start ps-3"><span id="info-os">Linux</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="d-flex flex-column gap-2 mt-4">
+          <button
+            id="edit-btn"
+            class="btn btn-outline-dark w-100"
+            type="button"
+          >
+            Uredi
+          </button>
+          <button
+            id="logout-btn"
+            class="btn btn-outline-danger w-100"
+            type="button"
+          >
+            Odjava
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-light border-top py-2 mt-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="footer-dev text-start">
+          <strong>Developeri:</strong><br />
+          Marko Špoljarec<br />
+          Stjepan
+        </div>
+        <img
+          src="assets/vub-logo.png"
+          alt="Logo fakulteta"
+          class="footer-logo"
+        />
+      </div>
+    </footer>
+  </body>
+</html>

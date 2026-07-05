@@ -1,0 +1,29 @@
+/*index.html*/
+.logo-responsive {
+  height: 80px;
+}
+.title-responsive {
+  color: #40b0fa;
+  font-size: 1.8rem;
+}
+.footer-logo {
+  height: 60px;
+}
+.footer-dev {
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .logo-responsive {
+    height: 100px;
+  }
+  .title-responsive {
+    font-size: 3rem;
+  }
+  .footer-dev {
+    font-size: 1.1rem;
+  }
+  .footer-logo {
+    height: 75px;
+  }
+}

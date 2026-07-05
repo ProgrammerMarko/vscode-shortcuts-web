@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VSCode Shortcuts Online</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+      defer
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script src="js/variables.js" defer></script>
+    <script src="js/shortcuts.js" defer></script>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header class="bg-light border-bottom mb-3">
+      <div class="container py-2">
+        <div class="d-flex justify-content-center align-items-center mb-2">
+          <img
+            src="assets/logo.png"
+            alt="VSCode Logo"
+            class="logo-responsive me-2"
+          />
+          <span class="fw-bold title-responsive">Shortcuts Online</span>
+        </div>
+        <nav>
+          <ul class="nav justify-content-center border rounded bg-white">
+            <li class="nav-item">
+              <a class="nav-link px-3 active fw-bold" href="shortcuts.html"
+                >Shortcuts</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="quiz.html">Kviz</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="account.html">Račun</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="flex-fill d-flex align-items-center">
+      <div class="container" style="max-width: 700px">
+        <div class="row g-2 mb-3">
+          <div class="col-md-3">
+            <select id="os-filter" class="form-select">
+              <option value="Linux" selected>Linux</option>
+              <option value="Windows">Windows</option>
+              <option value="Mac">Mac</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <select id="group-filter" class="form-select">
+              <!-- Popunjava se JS-om -->
+            </select>
+          </div>
+          <div class="col-md-6">
+            <input
+              id="desc-filter"
+              class="form-control"
+              type="text"
+              placeholder="Pretraži po opisu..."
+            />
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table
+            class="table table-striped text-center align-middle mb-0"
+            style="min-width: 600px"
+          >
+            <thead>
+              <tr>
+                <th style="width: 25%; white-space: nowrap">
+                  Kombinacija tipki
+                </th>
+                <th style="width: 20%; white-space: nowrap">Grupa</th>
+                <th style="width: 55%; white-space: nowrap">Opis</th>
+              </tr>
+            </thead>
+            <tbody id="shortcuts-table-body"></tbody>
+          </table>
+        </div>
+        <div
+          id="shortcuts-pagination"
+          class="d-flex justify-content-center mt-3"
+        ></div>
+      </div>
+    </main>
+    <footer class="bg-light border-top py-2 mt-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="footer-dev text-start">
+          <strong>Developeri:</strong><br />
+          Marko Špoljarec<br />
+          Stjepan
+        </div>
+        <img
+          src="assets/vub-logo.png"
+          alt="Logo fakulteta"
+          class="footer-logo"
+        />
+      </div>
+    </footer>
+  </body>
+</html>
